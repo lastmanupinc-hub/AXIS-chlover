@@ -1,0 +1,361 @@
+{
+  "version": "1.0.0",
+  "project": "generated-project",
+  "generated_at": "2026-04-21T04:03:18.634Z",
+  "total_symbols": 68,
+  "file_count": 6,
+  "symbols": {
+    "dashboard-widget.tsx": [
+      {
+        "name": "dashboardData",
+        "type": "const",
+        "line": 3
+      }
+    ],
+    "embed-snippet.ts": [
+      {
+        "name": "PROJECT_CONTEXT",
+        "type": "const",
+        "line": 7
+      },
+      {
+        "name": "embedProjectContext",
+        "type": "function",
+        "line": 32
+      }
+    ],
+    "generated-component.tsx": [
+      {
+        "name": "AXISChloverConfig",
+        "type": "interface",
+        "line": 4
+      },
+      {
+        "name": "createAXISChlover",
+        "type": "function",
+        "line": 9
+      }
+    ],
+    "generative-sketch.ts": [
+      {
+        "name": "Node",
+        "type": "interface",
+        "line": 7
+      },
+      {
+        "name": "Edge",
+        "type": "interface",
+        "line": 17
+      },
+      {
+        "name": "CONFIG",
+        "type": "const",
+        "line": 23
+      },
+      {
+        "name": "createNodes",
+        "type": "function",
+        "line": 35
+      },
+      {
+        "name": "createEdges",
+        "type": "function",
+        "line": 52
+      },
+      {
+        "name": "simulate",
+        "type": "function",
+        "line": 65
+      },
+      {
+        "name": "renderSketch",
+        "type": "function",
+        "line": 103
+      },
+      {
+        "name": "frame",
+        "type": "function",
+        "line": 110
+      }
+    ],
+    "remotion-script.ts": [
+      {
+        "name": "THEME",
+        "type": "const",
+        "line": 6
+      },
+      {
+        "name": "IntroScene",
+        "type": "function",
+        "line": 13
+      },
+      {
+        "name": "TechStackScene",
+        "type": "function",
+        "line": 24
+      },
+      {
+        "name": "ArchitectureScene",
+        "type": "function",
+        "line": 45
+      },
+      {
+        "name": "AbstractionsScene",
+        "type": "function",
+        "line": 62
+      },
+      {
+        "name": "AXISChloverVideo",
+        "type": "function",
+        "line": 79
+      }
+    ],
+    "spec.types.ts": [
+      {
+        "name": "JsonRpcVersion",
+        "type": "type",
+        "line": 12
+      },
+      {
+        "name": "JsonRpcId",
+        "type": "type",
+        "line": 13
+      },
+      {
+        "name": "JsonRpcRequest",
+        "type": "interface",
+        "line": 15
+      },
+      {
+        "name": "JsonRpcNotification",
+        "type": "interface",
+        "line": 22
+      },
+      {
+        "name": "JsonRpcSuccess",
+        "type": "interface",
+        "line": 28
+      },
+      {
+        "name": "JsonRpcErrorObject",
+        "type": "interface",
+        "line": 34
+      },
+      {
+        "name": "JsonRpcErrorResponse",
+        "type": "interface",
+        "line": 40
+      },
+      {
+        "name": "JsonRpcResponse",
+        "type": "type",
+        "line": 46
+      },
+      {
+        "name": "JsonRpcBatchRequest",
+        "type": "type",
+        "line": 47
+      },
+      {
+        "name": "JsonRpcBatchResponse",
+        "type": "type",
+        "line": 48
+      },
+      {
+        "name": "TransportKind",
+        "type": "type",
+        "line": 50
+      },
+      {
+        "name": "ClientInfo",
+        "type": "interface",
+        "line": 52
+      },
+      {
+        "name": "ServerInfo",
+        "type": "interface",
+        "line": 57
+      },
+      {
+        "name": "CapabilityAdvertisement",
+        "type": "interface",
+        "line": 62
+      },
+      {
+        "name": "InitializeParams",
+        "type": "interface",
+        "line": 70
+      },
+      {
+        "name": "InitializeResult",
+        "type": "interface",
+        "line": 76
+      },
+      {
+        "name": "InitializeRequest",
+        "type": "type",
+        "line": 82
+      },
+      {
+        "name": "InitializedNotification",
+        "type": "type",
+        "line": 83
+      },
+      {
+        "name": "SessionContext",
+        "type": "interface",
+        "line": 87
+      },
+      {
+        "name": "ToolSchema",
+        "type": "interface",
+        "line": 94
+      },
+      {
+        "name": "StandardSchemaV1",
+        "type": "interface",
+        "line": 101
+      },
+      {
+        "name": "ZodCompatibleSchema",
+        "type": "type",
+        "line": 107
+      },
+      {
+        "name": "ToolDefinition",
+        "type": "interface",
+        "line": 109
+      },
+      {
+        "name": "ToolCallParams",
+        "type": "interface",
+        "line": 116
+      },
+      {
+        "name": "ToolContentBlock",
+        "type": "interface",
+        "line": 121
+      },
+      {
+        "name": "ToolCallResult",
+        "type": "interface",
+        "line": 128
+      },
+      {
+        "name": "ToolsListRequest",
+        "type": "type",
+        "line": 134
+      },
+      {
+        "name": "ToolsListResult",
+        "type": "interface",
+        "line": 135
+      },
+      {
+        "name": "ToolCallRequest",
+        "type": "type",
+        "line": 139
+      },
+      {
+        "name": "ResourceTemplate",
+        "type": "interface",
+        "line": 143
+      },
+      {
+        "name": "ResourceDefinition",
+        "type": "interface",
+        "line": 150
+      },
+      {
+        "name": "ResourceContent",
+        "type": "interface",
+        "line": 157
+      },
+      {
+        "name": "ResourcesListResult",
+        "type": "interface",
+        "line": 164
+      },
+      {
+        "name": "ResourceReadParams",
+        "type": "interface",
+        "line": 169
+      },
+      {
+        "name": "ResourceReadResult",
+        "type": "interface",
+        "line": 173
+      },
+      {
+        "name": "ResourcesListRequest",
+        "type": "type",
+        "line": 177
+      },
+      {
+        "name": "ResourceReadRequest",
+        "type": "type",
+        "line": 178
+      },
+      {
+        "name": "PromptArgument",
+        "type": "interface",
+        "line": 180
+      },
+      {
+        "name": "PromptDefinition",
+        "type": "interface",
+        "line": 186
+      },
+      {
+        "name": "PromptMessage",
+        "type": "interface",
+        "line": 192
+      },
+      {
+        "name": "PromptGetParams",
+        "type": "interface",
+        "line": 197
+      },
+      {
+        "name": "PromptGetResult",
+        "type": "interface",
+        "line": 202
+      },
+      {
+        "name": "PromptsListRequest",
+        "type": "type",
+        "line": 206
+      },
+      {
+        "name": "PromptGetRequest",
+        "type": "type",
+        "line": 207
+      },
+      {
+        "name": "PaginationEnvelope",
+        "type": "interface",
+        "line": 209
+      },
+      {
+        "name": "CancelParams",
+        "type": "interface",
+        "line": 215
+      },
+      {
+        "name": "CancelNotification",
+        "type": "type",
+        "line": 219
+      },
+      {
+        "name": "ProgressParams",
+        "type": "interface",
+        "line": 223
+      },
+      {
+        "name": "ProgressNotification",
+        "type": "type",
+        "line": 229
+      }
+    ]
+  }
+}

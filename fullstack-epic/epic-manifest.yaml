@@ -1,0 +1,207 @@
+# AXIS Odyssey — FullStack Epic Manifest
+# Generated for: AXIS Chlover
+# Generated at: 2026-04-21T04:03:18.755Z
+
+epic:
+  project_name: "AXIS Chlover"
+  project_type: "library"
+  primary_language: "Markdown"
+  snapshot_id: "b19e12c3-1127-4dba-83ee-a2b85c57e861"
+  total_files: 94
+  total_loc: 8494
+  route_count: 0
+  model_count: 31
+  table_count: 0
+
+  readiness:
+    layers_detected: 1/8
+    average_confidence: 18%
+    total_gaps: 25
+    enterprise_ready: false
+
+  detected_stack:
+    - "Next.js (recommended)"
+    - "Express (recommended)"
+    - "Prisma (recommended)"
+    - "OAuth 2.0 + OIDC"
+    - "Docker Compose"
+    - "Kubernetes"
+    - "Terraform"
+    - "OpenTelemetry"
+    - "Grafana"
+    - "SOC2 Type II"
+    - "GDPR"
+    - "HIPAA"
+    - "MCP"
+    - "OpenAPI sub-specs"
+    - "RAG"
+
+  layers:
+    - id: frontend
+      name: "Frontend"
+      description: "React/Next.js app, design system, state management"
+      enterprise_depth: "Themeable, accessible, SSR-ready"
+      detected: false
+      confidence: 20%
+      gaps:
+        - "No frontend framework detected"
+        - "No CSS framework — recommend Tailwind"
+        - "No component documentation (Storybook)"
+      recommended_stack:
+        - "Next.js (recommended)"
+      key_outputs:
+        - "frontend-scaffold/"
+        - "design-system/"
+        - "state-config/"
+    - id: backend
+      name: "Backend"
+      description: "Service layer, API routes, business logic"
+      enterprise_depth: "Clean architecture, domain-driven"
+      detected: false
+      confidence: 20%
+      gaps:
+        - "No backend framework detected"
+        - "No clean architecture pattern detected"
+      recommended_stack:
+        - "Express (recommended)"
+      key_outputs:
+        - "backend-scaffold/"
+        - "api-routes/"
+        - "domain-logic/"
+    - id: data
+      name: "Data"
+      description: "Database schema, migrations, multi-tenant patterns"
+      enterprise_depth: "Multi-tenant, audit logs"
+      detected: false
+      confidence: 10%
+      gaps:
+        - "No database schema detected"
+        - "No audit log tables"
+        - "No multi-tenancy tables"
+      recommended_stack:
+        - "Prisma (recommended)"
+      key_outputs:
+        - "db-schema/"
+        - "migrations/"
+        - "audit-tables/"
+    - id: auth_security
+      name: "Auth & Security"
+      description: "OAuth, RBAC, SSO, audit trails"
+      enterprise_depth: "Enterprise-ready (SAML, SCIM)"
+      detected: false
+      confidence: 10%
+      gaps:
+        - "No authentication system detected"
+        - "No SAML/SSO support"
+        - "No SCIM provisioning"
+        - "No RBAC policy spec found"
+      recommended_stack:
+        - "OAuth 2.0 + OIDC"
+      key_outputs:
+        - "auth-spec/"
+        - "rbac-policy/"
+        - "sso-guide/"
+    - id: orchestration
+      name: "Orchestration"
+      description: "Docker Compose, Kubernetes, Terraform, GitOps"
+      enterprise_depth: "IaC + GitOps"
+      detected: false
+      confidence: 10%
+      gaps:
+        - "No Docker configuration"
+        - "No Kubernetes manifests"
+        - "No Terraform/IaC"
+        - "No CI/CD pipeline detected"
+      recommended_stack:
+        - "Docker Compose"
+        - "Kubernetes"
+        - "Terraform"
+      key_outputs:
+        - "orchestration/docker-compose.yaml"
+        - "orchestration/k8s/"
+        - "orchestration/terraform/"
+    - id: observability
+      name: "Observability"
+      description: "OpenTelemetry, structured logging, dashboards"
+      enterprise_depth: "Full enterprise monitoring"
+      detected: false
+      confidence: 10%
+      gaps:
+        - "No OpenTelemetry instrumentation"
+        - "No structured logging"
+        - "No dashboard definitions (Grafana/Datadog)"
+        - "No alert rule templates"
+      recommended_stack:
+        - "OpenTelemetry"
+        - "Grafana"
+      key_outputs:
+        - "observability/otel-config.yaml"
+        - "observability/dashboards/"
+        - "observability/alerts/"
+    - id: compliance
+      name: "Compliance"
+      description: "SOC2, GDPR, HIPAA evidence packs"
+      enterprise_depth: "Auto-generated evidence packs"
+      detected: false
+      confidence: 10%
+      gaps:
+        - "No SOC2 control mapping"
+        - "No GDPR data inventory"
+        - "No HIPAA technical safeguards checklist"
+      recommended_stack:
+        - "SOC2 Type II"
+        - "GDPR"
+        - "HIPAA"
+      key_outputs:
+        - "compliance/soc2-controls.md"
+        - "compliance/gdpr-inventory.md"
+        - "compliance/hipaa-safeguards.md"
+    - id: agent_layer
+      name: "Agent Layer"
+      description: "MCP tools, agent hand-off contracts, RAG indexes"
+      enterprise_depth: "Native agent swarm support"
+      detected: true
+      confidence: 50%
+      signals:
+        - "MCP configuration found"
+        - "Agent-related files found"
+      gaps:
+        - "No agent hand-off contracts"
+        - "No RAG index configuration"
+      recommended_stack:
+        - "MCP"
+        - "OpenAPI sub-specs"
+        - "RAG"
+      key_outputs:
+        - "agent-layer/mcp-tools/"
+        - "agent-layer/handoff-contracts/"
+        - "agent-layer/rag-config.yaml"
+
+  compliance_targets:
+    - SOC2
+    - GDPR
+    - HIPAA
+    - AP2/Visa
+
+  phase_map:
+    phase_1: "Foundation — manifest + gap report"
+    phase_2: "Layer generators — all 8 producing real output"
+    phase_3: "Enterprise — multi-repo, governance, self-hosted"
+
+  cross_references:
+    # AXIS program artifacts that complement the FullStack Epic layers
+    frontend:
+      - { program: theme, artifact: 'design-tokens.json', feeds: 'frontend-scaffold design system' }
+      - { program: brand, artifact: 'brand-guidelines.md', feeds: 'frontend-scaffold visual identity' }
+      - { program: frontend, artifact: 'component-guidelines.md', feeds: 'frontend-scaffold component tree' }
+      - { program: seo, artifact: 'meta-tag-audit.json', feeds: 'frontend-scaffold SEO layer' }
+    backend:
+      - { program: debug, artifact: 'debug-playbook.md', feeds: 'backend-scaffold observability' }
+      - { program: optimization, artifact: 'optimization-rules.md', feeds: 'backend-scaffold performance' }
+    infrastructure:
+      - { program: superpowers, artifact: 'automation-pipeline.yaml', feeds: 'ci-pipeline config' }
+      - { program: superpowers, artifact: 'connector-map.yaml', feeds: 'integration-map services' }
+    data:
+      - { program: search, artifact: 'context-map.json', feeds: 'db-schema entity relationships' }
+    compliance:
+      - { program: agentic-purchasing, artifact: 'policy-pack.md', feeds: 'auth-spec compliance rules' }

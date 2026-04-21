@@ -1,0 +1,72 @@
+{
+  "project": "AXIS Chlover",
+  "generated_at": "2026-04-21T04:03:18.638Z",
+  "project_summary": "AXIS Chlover is a library built with Markdown. It contains 94 files across 1 top-level directories. It defines 31 domain models.",
+  "detected_stack": [],
+  "framework": "unknown",
+  "global_meta": {
+    "charset": {
+      "required": true,
+      "value": "utf-8",
+      "status": "verify"
+    },
+    "viewport": {
+      "required": true,
+      "value": "width=device-width, initial-scale=1",
+      "status": "verify"
+    },
+    "robots": {
+      "required": true,
+      "value": "index, follow",
+      "status": "verify"
+    },
+    "theme-color": {
+      "required": false,
+      "recommended": true,
+      "value": "#0f172a"
+    },
+    "format-detection": {
+      "required": false,
+      "recommended": true,
+      "value": "telephone=no"
+    }
+  },
+  "per_route_audit": [],
+  "structured_data_recommendations": [],
+  "issues": [
+    {
+      "severity": "error",
+      "check": "Missing title tags",
+      "description": "Every page must have a unique <title>"
+    },
+    {
+      "severity": "error",
+      "check": "Missing meta description",
+      "description": "Every page must have a meta description under 160 chars"
+    },
+    {
+      "severity": "warning",
+      "check": "Missing OG image",
+      "description": "Pages without og:image get poor social sharing"
+    },
+    {
+      "severity": "warning",
+      "check": "Duplicate titles",
+      "description": "Each page should have a unique title"
+    },
+    {
+      "severity": "info",
+      "check": "Missing structured data",
+      "description": "Add JSON-LD for rich search results"
+    }
+  ],
+  "source_meta_scan": [
+    {
+      "path": "citation-index.json",
+      "has_title": false,
+      "has_og_tags": false,
+      "has_structured_data": false,
+      "has_description": false
+    }
+  ]
+}

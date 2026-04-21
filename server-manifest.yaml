@@ -1,0 +1,330 @@
+# MCP Server Manifest
+# Project: AXIS Chlover
+# Generated: 2026-04-21T04:03:18.643Z
+# Summary: AXIS Chlover is a library built with Markdown. It contains 94 files across 1 top-level directories. It defines 31 domain models.
+
+server:
+  name: "AXIS Chlover-mcp-server"
+  version: "1.0.0"
+  description: "MCP server for AXIS Chlover project integration"
+  protocol: "mcp"
+  transport: "stdio"
+
+  capabilities:
+    tools: true
+    resources: true
+    prompts: true
+
+  tools:
+    - name: analyze_project
+      description: Run full project analysis and return context map
+      input_schema:
+        type: object
+        properties:
+          depth:
+            type: string
+            enum: [quick, standard, deep]
+            default: standard
+
+    - name: search_code
+      description: Search project codebase by pattern or semantic query
+      input_schema:
+        type: object
+        required: [query]
+        properties:
+          query:
+            type: string
+          file_pattern:
+            type: string
+
+    - name: generate_files
+      description: Generate output files for a specific program
+      input_schema:
+        type: object
+        required: [program]
+        properties:
+          program:
+            type: string
+            enum: [search, debug, skills, frontend, seo, optimization, theme, brand, superpowers, marketing, notebook, obsidian, mcp, artifacts, remotion, canvas, algorithmic]
+
+    - name: query_axischloverconfig
+      description: Query AXISChloverConfig records (interface, 2 fields)
+      input_schema:
+        type: object
+        properties:
+          id:
+            type: string
+            description: Primary key or identifier for AXISChloverConfig
+          filter:
+            type: object
+            description: Optional filter criteria
+
+    - name: query_axischloverconfig
+      description: Query AXISChloverConfig records (interface, 0 fields)
+      input_schema:
+        type: object
+        properties:
+          id:
+            type: string
+            description: Primary key or identifier for AXISChloverConfig
+          filter:
+            type: object
+            description: Optional filter criteria
+
+    - name: query_edge
+      description: Query Edge records (interface, 3 fields)
+      input_schema:
+        type: object
+        properties:
+          id:
+            type: string
+            description: Primary key or identifier for Edge
+          filter:
+            type: object
+            description: Optional filter criteria
+
+    - name: query_node
+      description: Query Node records (interface, 7 fields)
+      input_schema:
+        type: object
+        properties:
+          id:
+            type: string
+            description: Primary key or identifier for Node
+          filter:
+            type: object
+            description: Optional filter criteria
+
+    - name: query_cancelparams
+      description: Query CancelParams records (interface, 1 fields)
+      input_schema:
+        type: object
+        properties:
+          id:
+            type: string
+            description: Primary key or identifier for CancelParams
+          filter:
+            type: object
+            description: Optional filter criteria
+
+    - name: query_capabilityadvertisement
+      description: Query CapabilityAdvertisement records (interface, 5 fields)
+      input_schema:
+        type: object
+        properties:
+          id:
+            type: string
+            description: Primary key or identifier for CapabilityAdvertisement
+          filter:
+            type: object
+            description: Optional filter criteria
+
+    - name: query_clientinfo
+      description: Query ClientInfo records (interface, 2 fields)
+      input_schema:
+        type: object
+        properties:
+          id:
+            type: string
+            description: Primary key or identifier for ClientInfo
+          filter:
+            type: object
+            description: Optional filter criteria
+
+    - name: query_initializeparams
+      description: Query InitializeParams records (interface, 3 fields)
+      input_schema:
+        type: object
+        properties:
+          id:
+            type: string
+            description: Primary key or identifier for InitializeParams
+          filter:
+            type: object
+            description: Optional filter criteria
+
+    - name: query_initializeresult
+      description: Query InitializeResult records (interface, 3 fields)
+      input_schema:
+        type: object
+        properties:
+          id:
+            type: string
+            description: Primary key or identifier for InitializeResult
+          filter:
+            type: object
+            description: Optional filter criteria
+
+    - name: query_jsonrpcerrorobject
+      description: Query JsonRpcErrorObject records (interface, 3 fields)
+      input_schema:
+        type: object
+        properties:
+          id:
+            type: string
+            description: Primary key or identifier for JsonRpcErrorObject
+          filter:
+            type: object
+            description: Optional filter criteria
+
+    - name: query_jsonrpcerrorresponse
+      description: Query JsonRpcErrorResponse records (interface, 3 fields)
+      input_schema:
+        type: object
+        properties:
+          id:
+            type: string
+            description: Primary key or identifier for JsonRpcErrorResponse
+          filter:
+            type: object
+            description: Optional filter criteria
+
+    - name: query_progressparams
+      description: Query ProgressParams records (interface, 3 fields)
+      input_schema:
+        type: object
+        properties:
+          id:
+            type: string
+            description: Primary key or identifier for ProgressParams
+          filter:
+            type: object
+            description: Optional filter criteria
+
+  resources:
+    - uri: project://context-map
+      name: Project Context Map
+      mime_type: application/json
+      description: Full project context including structure, detection, and architecture signals
+
+    - uri: project://repo-profile
+      name: Repository Profile
+      mime_type: application/yaml
+      description: Repository health, structure summary, and detection results
+
+    - uri: project://architecture-summary
+      name: Architecture Summary
+      mime_type: text/markdown
+      description: Human-readable architecture overview
+
+    - uri: model://AXISChloverConfig
+      name: AXISChloverConfig
+      mime_type: application/json
+      description: interface with 2 fields (generated-component.tsx)
+
+    - uri: model://AXISChloverConfig
+      name: AXISChloverConfig
+      mime_type: application/json
+      description: interface with 0 fields (generated-component.tsx)
+
+    - uri: model://Edge
+      name: Edge
+      mime_type: application/json
+      description: interface with 3 fields (generative-sketch.ts)
+
+    - uri: model://Node
+      name: Node
+      mime_type: application/json
+      description: interface with 7 fields (generative-sketch.ts)
+
+    - uri: model://CancelParams
+      name: CancelParams
+      mime_type: application/json
+      description: interface with 1 field (spec.types.ts)
+
+    - uri: model://CapabilityAdvertisement
+      name: CapabilityAdvertisement
+      mime_type: application/json
+      description: interface with 5 fields (spec.types.ts)
+
+    - uri: model://ClientInfo
+      name: ClientInfo
+      mime_type: application/json
+      description: interface with 2 fields (spec.types.ts)
+
+    - uri: model://InitializeParams
+      name: InitializeParams
+      mime_type: application/json
+      description: interface with 3 fields (spec.types.ts)
+
+    - uri: model://InitializeResult
+      name: InitializeResult
+      mime_type: application/json
+      description: interface with 3 fields (spec.types.ts)
+
+    - uri: model://JsonRpcErrorObject
+      name: JsonRpcErrorObject
+      mime_type: application/json
+      description: interface with 3 fields (spec.types.ts)
+
+    - uri: model://JsonRpcErrorResponse
+      name: JsonRpcErrorResponse
+      mime_type: application/json
+      description: interface with 3 fields (spec.types.ts)
+
+    - uri: model://ProgressParams
+      name: ProgressParams
+      mime_type: application/json
+      description: interface with 3 fields (spec.types.ts)
+
+    - uri: model://PromptArgument
+      name: PromptArgument
+      mime_type: application/json
+      description: interface with 3 fields (spec.types.ts)
+
+    - uri: model://PromptDefinition
+      name: PromptDefinition
+      mime_type: application/json
+      description: interface with 3 fields (spec.types.ts)
+
+    - uri: model://PromptGetParams
+      name: PromptGetParams
+      mime_type: application/json
+      description: interface with 2 fields (spec.types.ts)
+
+  prompts:
+    - name: review_code
+      description: Review code following AXIS Chlover conventions
+      arguments:
+        - name: file_path
+          type: string
+          required: true
+
+    - name: debug_issue
+      description: Debug an issue using project-specific playbooks
+      arguments:
+        - name: error_message
+          type: string
+          required: true
+        - name: stack_trace
+          type: string
+
+  runtime:
+    language: Markdown
+    entry: "src/index.ts"
+    env:
+      - name: AXIS_PROJECT_ID
+        required: true
+      - name: AXIS_API_URL
+        default: "http://localhost:4000"
+
+  dependencies:
+
+  # Detected Server/Tool Files
+  source_files:
+    - path: "mcp/build-artifacts.md"
+      exports: []
+    - path: "mcp/core-implementation-artifacts.md"
+      exports: ["export { ... }", "export type { ... }", "export class McpServer { ... }", "export interface TransportAdapter { ... }", "export class StdioServerTransport implements TransportAdapter { ... }"]
+    - path: "mcp/fintech-domain-schema.yaml"
+      exports: []
+    - path: "mcp/fintech-mcp-surface-package.md"
+      exports: ["export function registerFintechTools(server: McpServer) { ... }"]
+    - path: "mcp/monorepo-structure.md"
+      exports: []
+    - path: "mcp/package-json.package.template.json"
+      exports: []
+    - path: "mcp/package-json.root.template.json"
+      exports: []
+    - path: "mcp/project-setup.md"
+      exports: []

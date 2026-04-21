@@ -1,0 +1,72 @@
+{
+  "project": "AXIS Chlover",
+  "generated_at": "2026-04-21T04:03:18.611Z",
+  "project_summary": "AXIS Chlover is a library built with Markdown. It contains 94 files across 1 top-level directories. It defines 31 domain models.",
+  "detected_stack": [],
+  "total_capabilities": 7,
+  "categories": [
+    "build",
+    "analysis",
+    "setup",
+    "version_control"
+  ],
+  "capabilities": [
+    {
+      "id": "build",
+      "name": "Build Project",
+      "category": "build",
+      "provider": "npm",
+      "command": "npm run build",
+      "available": true
+    },
+    {
+      "id": "dev",
+      "name": "Start Dev Server",
+      "category": "build",
+      "provider": "npm",
+      "command": "npm run dev",
+      "available": true
+    },
+    {
+      "id": "lint",
+      "name": "Lint Code",
+      "category": "analysis",
+      "provider": "eslint",
+      "command": "npm run lint",
+      "available": false
+    },
+    {
+      "id": "format",
+      "name": "Format Code",
+      "category": "analysis",
+      "provider": "prettier",
+      "command": "npm run format",
+      "available": false
+    },
+    {
+      "id": "install",
+      "name": "Install Dependencies",
+      "category": "setup",
+      "provider": "npm",
+      "command": "npm install",
+      "available": true
+    },
+    {
+      "id": "git_status",
+      "name": "Git Status",
+      "category": "version_control",
+      "provider": "git",
+      "command": "git status",
+      "available": true
+    },
+    {
+      "id": "git_commit",
+      "name": "Git Commit",
+      "category": "version_control",
+      "provider": "git",
+      "command": "git add -A && git commit -m \"<message>\"",
+      "available": true
+    }
+  ],
+  "source_scripts": null
+}

@@ -1,0 +1,49 @@
+{
+  "project": "AXIS Chlover",
+  "generated_at": "2026-04-21T04:03:18.642Z",
+  "total_citations": 3,
+  "by_type": {
+    "documentation": 0,
+    "reference": 3,
+    "pattern": 0,
+    "library": 0,
+    "source": 0
+  },
+  "citations": [
+    {
+      "id": "lang-markdown",
+      "type": "reference",
+      "title": "Markdown Language Reference",
+      "source": "https://www.google.com/search?q=Markdown+reference",
+      "relevance": "primary",
+      "tags": [
+        "language",
+        "markdown"
+      ]
+    },
+    {
+      "id": "lang-json",
+      "type": "reference",
+      "title": "JSON Language Reference",
+      "source": "https://www.google.com/search?q=JSON+reference",
+      "relevance": "primary",
+      "tags": [
+        "language",
+        "json"
+      ]
+    },
+    {
+      "id": "lang-yaml",
+      "type": "reference",
+      "title": "YAML Language Reference",
+      "source": "https://www.google.com/search?q=YAML+reference",
+      "relevance": "secondary",
+      "tags": [
+        "language",
+        "yaml"
+      ]
+    }
+  ],
+  "source_file_count": 94,
+  "source_entry_points": []
+}

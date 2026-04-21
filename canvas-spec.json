@@ -1,0 +1,166 @@
+{
+  "project": "AXIS Chlover",
+  "generated_at": "2026-04-21T04:03:18.618Z",
+  "design_system": {
+    "colors": {
+      "primary": "#6366f1",
+      "secondary": "#8b5cf6",
+      "accent": "#06b6d4",
+      "background": "#0f172a",
+      "surface": "#1e293b",
+      "text": "#f8fafc",
+      "muted": "#94a3b8"
+    },
+    "typography": {
+      "heading": {
+        "family": "Inter",
+        "weight": 700,
+        "sizes": [
+          48,
+          36,
+          28,
+          24
+        ]
+      },
+      "body": {
+        "family": "Inter",
+        "weight": 400,
+        "sizes": [
+          16,
+          14,
+          12
+        ]
+      },
+      "code": {
+        "family": "JetBrains Mono",
+        "weight": 400,
+        "sizes": [
+          14,
+          12
+        ]
+      }
+    },
+    "spacing": {
+      "unit": 8,
+      "scale": [
+        4,
+        8,
+        12,
+        16,
+        24,
+        32,
+        48,
+        64
+      ]
+    },
+    "border_radius": {
+      "sm": 4,
+      "md": 8,
+      "lg": 12,
+      "xl": 16
+    }
+  },
+  "templates": [
+    {
+      "id": "social-og",
+      "name": "Open Graph Image",
+      "width": 1200,
+      "height": 630,
+      "use_case": "Social media sharing (Twitter, LinkedIn, Facebook)",
+      "layers": [
+        "background",
+        "logo",
+        "title",
+        "subtitle",
+        "tech-badges"
+      ]
+    },
+    {
+      "id": "social-square",
+      "name": "Square Social Post",
+      "width": 1080,
+      "height": 1080,
+      "use_case": "Instagram, social media feeds",
+      "layers": [
+        "background",
+        "header",
+        "stats-grid",
+        "footer"
+      ]
+    },
+    {
+      "id": "poster-a4",
+      "name": "A4 Poster",
+      "width": 2480,
+      "height": 3508,
+      "use_case": "Print-ready poster, presentations",
+      "layers": [
+        "background",
+        "hero",
+        "architecture-diagram",
+        "stats",
+        "footer"
+      ]
+    },
+    {
+      "id": "banner-wide",
+      "name": "Wide Banner",
+      "width": 1920,
+      "height": 480,
+      "use_case": "GitHub readme, website hero",
+      "layers": [
+        "background",
+        "gradient",
+        "title",
+        "description",
+        "badges"
+      ]
+    }
+  ],
+  "data_bindings": {
+    "title": "AXIS Chlover",
+    "subtitle": null,
+    "type": "library",
+    "language": "Markdown",
+    "project_summary": "AXIS Chlover is a library built with Markdown. It contains 94 files across 1 top-level directories. It defines 31 domain models.",
+    "frameworks": [],
+    "framework_names": [],
+    "language_stats": [
+      {
+        "name": "Markdown",
+        "percent": 45.6,
+        "loc": 3875
+      },
+      {
+        "name": "JSON",
+        "percent": 38.1,
+        "loc": 3240
+      },
+      {
+        "name": "YAML",
+        "percent": 8,
+        "loc": 682
+      },
+      {
+        "name": "TypeScript",
+        "percent": 5,
+        "loc": 427
+      },
+      {
+        "name": "CSS",
+        "percent": 3.2,
+        "loc": 270
+      }
+    ],
+    "architecture_score": 0.6,
+    "patterns": [],
+    "layer_boundaries": [],
+    "entry_point_count": 0,
+    "hotspot_count": 0,
+    "domain_model_count": 31,
+    "route_count": 0,
+    "total_files": 94,
+    "total_loc": 8494
+  },
+  "source_asset_files": null
+}

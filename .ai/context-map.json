@@ -1,0 +1,973 @@
+{
+  "version": "1.0.0",
+  "snapshot_id": "b19e12c3-1127-4dba-83ee-a2b85c57e861",
+  "project_id": "1e41d88e-1e07-4e40-938c-da3d66481b2e",
+  "generated_at": "2026-04-21T04:03:18.516Z",
+  "project_identity": {
+    "name": "AXIS Chlover",
+    "type": "library",
+    "primary_language": "Markdown",
+    "description": null,
+    "repo_url": null,
+    "go_module": null
+  },
+  "structure": {
+    "total_files": 94,
+    "total_directories": 1,
+    "total_loc": 8494,
+    "file_tree_summary": [
+      {
+        "path": "ab-test-plan.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 51,
+        "role": "documentation"
+      },
+      {
+        "path": "agent-purchasing-playbook.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 312,
+        "role": "documentation"
+      },
+      {
+        "path": "AGENTS.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 148,
+        "role": "documentation"
+      },
+      {
+        "path": "architecture-summary.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 193,
+        "role": "documentation"
+      },
+      {
+        "path": "artifact-spec.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 24,
+        "role": "documentation"
+      },
+      {
+        "path": "asset-checklist.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 26,
+        "role": "documentation"
+      },
+      {
+        "path": "asset-guidelines.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 40,
+        "role": "documentation"
+      },
+      {
+        "path": "automation-pipeline.yaml",
+        "type": "file",
+        "language": "YAML",
+        "loc": 90,
+        "role": "unknown"
+      },
+      {
+        "path": "brand-board.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 80,
+        "role": "documentation"
+      },
+      {
+        "path": "brand-guidelines.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 35,
+        "role": "documentation"
+      },
+      {
+        "path": "campaign-brief.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 24,
+        "role": "documentation"
+      },
+      {
+        "path": "canvas-spec.json",
+        "type": "file",
+        "language": "JSON",
+        "loc": 166,
+        "role": "unknown"
+      },
+      {
+        "path": "capability-registry.json",
+        "type": "file",
+        "language": "JSON",
+        "loc": 72,
+        "role": "unknown"
+      },
+      {
+        "path": "channel-rulebook.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 67,
+        "role": "documentation"
+      },
+      {
+        "path": "checkout-flow.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 201,
+        "role": "documentation"
+      },
+      {
+        "path": "citation-index.json",
+        "type": "file",
+        "language": "JSON",
+        "loc": 49,
+        "role": "unknown"
+      },
+      {
+        "path": "CLAUDE.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 100,
+        "role": "documentation"
+      },
+      {
+        "path": "collection-map.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 61,
+        "role": "documentation"
+      },
+      {
+        "path": "commerce-registry.json",
+        "type": "file",
+        "language": "JSON",
+        "loc": 248,
+        "role": "unknown"
+      },
+      {
+        "path": "component-guidelines.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 31,
+        "role": "documentation"
+      },
+      {
+        "path": "component-library.json",
+        "type": "file",
+        "language": "JSON",
+        "loc": 225,
+        "role": "unknown"
+      },
+      {
+        "path": "component-theme-map.json",
+        "type": "file",
+        "language": "JSON",
+        "loc": 49,
+        "role": "unknown"
+      },
+      {
+        "path": "connector-map.yaml",
+        "type": "file",
+        "language": "YAML",
+        "loc": 131,
+        "role": "unknown"
+      },
+      {
+        "path": "content-audit.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 42,
+        "role": "documentation"
+      },
+      {
+        "path": "content-constraints.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 38,
+        "role": "documentation"
+      },
+      {
+        "path": "cost-estimate.json",
+        "type": "file",
+        "language": "JSON",
+        "loc": 213,
+        "role": "unknown"
+      },
+      {
+        "path": "cro-playbook.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 24,
+        "role": "documentation"
+      },
+      {
+        "path": "dark-mode-tokens.json",
+        "type": "file",
+        "language": "JSON",
+        "loc": 128,
+        "role": "unknown"
+      },
+      {
+        "path": "dashboard-widget.tsx",
+        "type": "file",
+        "language": "TypeScript",
+        "loc": 8,
+        "role": "source"
+      },
+      {
+        "path": "dependency-hotspots.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 11,
+        "role": "documentation"
+      },
+      {
+        "path": "embed-snippet.ts",
+        "type": "file",
+        "language": "TypeScript",
+        "loc": 34,
+        "role": "source"
+      },
+      {
+        "path": "export-manifest.yaml",
+        "type": "file",
+        "language": "YAML",
+        "loc": 76,
+        "role": "unknown"
+      },
+      {
+        "path": "funnel-map.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 45,
+        "role": "documentation"
+      },
+      {
+        "path": "generated-component.tsx",
+        "type": "file",
+        "language": "TypeScript",
+        "loc": 11,
+        "role": "source"
+      },
+      {
+        "path": "generative-sketch.ts",
+        "type": "file",
+        "language": "TypeScript",
+        "loc": 116,
+        "role": "source"
+      },
+      {
+        "path": "graph-prompt-map.json",
+        "type": "file",
+        "language": "JSON",
+        "loc": 405,
+        "role": "unknown"
+      },
+      {
+        "path": "incident-template.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 57,
+        "role": "documentation"
+      },
+      {
+        "path": "layout-patterns.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 33,
+        "role": "documentation"
+      },
+      {
+        "path": "linking-policy.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 37,
+        "role": "documentation"
+      },
+      {
+        "path": "mcp/build-artifacts.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 17,
+        "role": "documentation"
+      },
+      {
+        "path": "mcp/core-implementation-artifacts.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 296,
+        "role": "documentation"
+      },
+      {
+        "path": "mcp/fintech-domain-schema.yaml",
+        "type": "file",
+        "language": "YAML",
+        "loc": 65,
+        "role": "unknown"
+      },
+      {
+        "path": "mcp/fintech-mcp-surface-package.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 65,
+        "role": "documentation"
+      },
+      {
+        "path": "mcp/monorepo-structure.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 77,
+        "role": "documentation"
+      },
+      {
+        "path": "mcp/package-json.package.template.json",
+        "type": "file",
+        "language": "JSON",
+        "loc": 28,
+        "role": "unknown"
+      },
+      {
+        "path": "mcp/package-json.root.template.json",
+        "type": "file",
+        "language": "JSON",
+        "loc": 33,
+        "role": "unknown"
+      },
+      {
+        "path": "mcp/project-setup.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 23,
+        "role": "documentation"
+      },
+      {
+        "path": "mcp/README.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 40,
+        "role": "documentation"
+      },
+      {
+        "path": "mcp/testing-documentation-polish-artifacts.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 25,
+        "role": "documentation"
+      },
+      {
+        "path": "mcp/tsconfig.package.template.json",
+        "type": "file",
+        "language": "JSON",
+        "loc": 36,
+        "role": "config"
+      },
+      {
+        "path": "mcp/tsconfig.root.template.json",
+        "type": "file",
+        "language": "JSON",
+        "loc": 60,
+        "role": "config"
+      },
+      {
+        "path": "mcp-config.json",
+        "type": "file",
+        "language": "JSON",
+        "loc": 351,
+        "role": "unknown"
+      },
+      {
+        "path": "mcp-registry-metadata.json",
+        "type": "file",
+        "language": "JSON",
+        "loc": 25,
+        "role": "unknown"
+      },
+      {
+        "path": "messaging-system.yaml",
+        "type": "file",
+        "language": "YAML",
+        "loc": 35,
+        "role": "unknown"
+      },
+      {
+        "path": "meta-tag-audit.json",
+        "type": "file",
+        "language": "JSON",
+        "loc": 72,
+        "role": "unknown"
+      },
+      {
+        "path": "negotiation-rules.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 118,
+        "role": "documentation"
+      },
+      {
+        "path": "notebook-summary.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 56,
+        "role": "documentation"
+      },
+      {
+        "path": "obsidian-skill-pack.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 75,
+        "role": "documentation"
+      },
+      {
+        "path": "parameter-pack.json",
+        "type": "file",
+        "language": "JSON",
+        "loc": 107,
+        "role": "unknown"
+      },
+      {
+        "path": "policy-pack.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 83,
+        "role": "documentation"
+      },
+      {
+        "path": "poster-layouts.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 54,
+        "role": "documentation"
+      },
+      {
+        "path": "product-schema.json",
+        "type": "file",
+        "language": "JSON",
+        "loc": 263,
+        "role": "unknown"
+      },
+      {
+        "path": "PROJECT_BACKGROUND_AND_RESTART.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 53,
+        "role": "documentation"
+      },
+      {
+        "path": "prompt-diff-report.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 15,
+        "role": "documentation"
+      },
+      {
+        "path": "protocol-spec.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 223,
+        "role": "documentation"
+      },
+      {
+        "path": "refactor-checklist.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 41,
+        "role": "documentation"
+      },
+      {
+        "path": "remotion-script.ts",
+        "type": "file",
+        "language": "TypeScript",
+        "loc": 79,
+        "role": "source"
+      },
+      {
+        "path": "render-config.json",
+        "type": "file",
+        "language": "JSON",
+        "loc": 193,
+        "role": "unknown"
+      },
+      {
+        "path": "repo-run-stats.json",
+        "type": "file",
+        "language": "JSON",
+        "loc": 81,
+        "role": "unknown"
+      },
+      {
+        "path": "research-threads.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 28,
+        "role": "documentation"
+      },
+      {
+        "path": "root-cause-checklist.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 63,
+        "role": "documentation"
+      },
+      {
+        "path": "route-priority-map.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 3,
+        "role": "documentation"
+      },
+      {
+        "path": "scene-plan.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 41,
+        "role": "documentation"
+      },
+      {
+        "path": "schema-recommendations.json",
+        "type": "file",
+        "language": "JSON",
+        "loc": 21,
+        "role": "unknown"
+      },
+      {
+        "path": "sequence-pack.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 24,
+        "role": "documentation"
+      },
+      {
+        "path": "server-manifest.yaml",
+        "type": "file",
+        "language": "YAML",
+        "loc": 285,
+        "role": "unknown"
+      },
+      {
+        "path": "social-pack.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 35,
+        "role": "documentation"
+      },
+      {
+        "path": "source-map.json",
+        "type": "file",
+        "language": "JSON",
+        "loc": 39,
+        "role": "unknown"
+      },
+      {
+        "path": "spec.types.ts",
+        "type": "file",
+        "language": "TypeScript",
+        "loc": 179,
+        "role": "source"
+      },
+      {
+        "path": "storyboard.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 75,
+        "role": "documentation"
+      },
+      {
+        "path": "study-brief.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 68,
+        "role": "documentation"
+      },
+      {
+        "path": "superpower-pack.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 29,
+        "role": "documentation"
+      },
+      {
+        "path": "template-pack.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 74,
+        "role": "documentation"
+      },
+      {
+        "path": "test-generation-rules.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 55,
+        "role": "documentation"
+      },
+      {
+        "path": "theme-guidelines.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 163,
+        "role": "documentation"
+      },
+      {
+        "path": "theme.css",
+        "type": "file",
+        "language": "CSS",
+        "loc": 270,
+        "role": "unknown"
+      },
+      {
+        "path": "token-budget-plan.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 42,
+        "role": "documentation"
+      },
+      {
+        "path": "tracing-rules.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 40,
+        "role": "documentation"
+      },
+      {
+        "path": "ui-audit.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 40,
+        "role": "documentation"
+      },
+      {
+        "path": "variation-matrix.json",
+        "type": "file",
+        "language": "JSON",
+        "loc": 283,
+        "role": "unknown"
+      },
+      {
+        "path": "vault-rules.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 43,
+        "role": "documentation"
+      },
+      {
+        "path": "voice-and-tone.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 46,
+        "role": "documentation"
+      },
+      {
+        "path": "workflow-pack.md",
+        "type": "file",
+        "language": "Markdown",
+        "loc": 65,
+        "role": "documentation"
+      },
+      {
+        "path": "workflow-registry.json",
+        "type": "file",
+        "language": "JSON",
+        "loc": 93,
+        "role": "unknown"
+      }
+    ],
+    "top_level_layout": [
+      {
+        "name": "mcp",
+        "purpose": "project_directory",
+        "file_count": 12
+      }
+    ]
+  },
+  "detection": {
+    "languages": [
+      {
+        "name": "Markdown",
+        "file_count": 57,
+        "loc": 3875,
+        "loc_percent": 45.6
+      },
+      {
+        "name": "JSON",
+        "file_count": 24,
+        "loc": 3240,
+        "loc_percent": 38.1
+      },
+      {
+        "name": "YAML",
+        "file_count": 6,
+        "loc": 682,
+        "loc_percent": 8
+      },
+      {
+        "name": "TypeScript",
+        "file_count": 6,
+        "loc": 427,
+        "loc_percent": 5
+      },
+      {
+        "name": "CSS",
+        "file_count": 1,
+        "loc": 270,
+        "loc_percent": 3.2
+      }
+    ],
+    "frameworks": [],
+    "build_tools": [],
+    "test_frameworks": [],
+    "package_managers": [],
+    "ci_platform": null,
+    "deployment_target": null
+  },
+  "dependency_graph": {
+    "external_dependencies": [],
+    "internal_imports": [],
+    "hotspots": []
+  },
+  "entry_points": [],
+  "routes": [],
+  "domain_models": [
+    {
+      "name": "AXISChloverConfig",
+      "kind": "interface",
+      "language": "TypeScript",
+      "field_count": 2,
+      "source_file": "generated-component.tsx"
+    },
+    {
+      "name": "AXISChloverConfig",
+      "kind": "interface",
+      "language": "TypeScript",
+      "field_count": 0,
+      "source_file": "generated-component.tsx"
+    },
+    {
+      "name": "Edge",
+      "kind": "interface",
+      "language": "TypeScript",
+      "field_count": 3,
+      "source_file": "generative-sketch.ts"
+    },
+    {
+      "name": "Node",
+      "kind": "interface",
+      "language": "TypeScript",
+      "field_count": 7,
+      "source_file": "generative-sketch.ts"
+    },
+    {
+      "name": "CancelParams",
+      "kind": "interface",
+      "language": "TypeScript",
+      "field_count": 1,
+      "source_file": "spec.types.ts"
+    },
+    {
+      "name": "CapabilityAdvertisement",
+      "kind": "interface",
+      "language": "TypeScript",
+      "field_count": 5,
+      "source_file": "spec.types.ts"
+    },
+    {
+      "name": "ClientInfo",
+      "kind": "interface",
+      "language": "TypeScript",
+      "field_count": 2,
+      "source_file": "spec.types.ts"
+    },
+    {
+      "name": "InitializeParams",
+      "kind": "interface",
+      "language": "TypeScript",
+      "field_count": 3,
+      "source_file": "spec.types.ts"
+    },
+    {
+      "name": "InitializeResult",
+      "kind": "interface",
+      "language": "TypeScript",
+      "field_count": 3,
+      "source_file": "spec.types.ts"
+    },
+    {
+      "name": "JsonRpcErrorObject",
+      "kind": "interface",
+      "language": "TypeScript",
+      "field_count": 3,
+      "source_file": "spec.types.ts"
+    },
+    {
+      "name": "JsonRpcErrorResponse",
+      "kind": "interface",
+      "language": "TypeScript",
+      "field_count": 3,
+      "source_file": "spec.types.ts"
+    },
+    {
+      "name": "ProgressParams",
+      "kind": "interface",
+      "language": "TypeScript",
+      "field_count": 3,
+      "source_file": "spec.types.ts"
+    },
+    {
+      "name": "PromptArgument",
+      "kind": "interface",
+      "language": "TypeScript",
+      "field_count": 3,
+      "source_file": "spec.types.ts"
+    },
+    {
+      "name": "PromptDefinition",
+      "kind": "interface",
+      "language": "TypeScript",
+      "field_count": 3,
+      "source_file": "spec.types.ts"
+    },
+    {
+      "name": "PromptGetParams",
+      "kind": "interface",
+      "language": "TypeScript",
+      "field_count": 2,
+      "source_file": "spec.types.ts"
+    },
+    {
+      "name": "PromptGetResult",
+      "kind": "interface",
+      "language": "TypeScript",
+      "field_count": 1,
+      "source_file": "spec.types.ts"
+    },
+    {
+      "name": "PromptMessage",
+      "kind": "interface",
+      "language": "TypeScript",
+      "field_count": 2,
+      "source_file": "spec.types.ts"
+    },
+    {
+      "name": "ResourceContent",
+      "kind": "interface",
+      "language": "TypeScript",
+      "field_count": 4,
+      "source_file": "spec.types.ts"
+    },
+    {
+      "name": "ResourceDefinition",
+      "kind": "interface",
+      "language": "TypeScript",
+      "field_count": 4,
+      "source_file": "spec.types.ts"
+    },
+    {
+      "name": "ResourceReadParams",
+      "kind": "interface",
+      "language": "TypeScript",
+      "field_count": 1,
+      "source_file": "spec.types.ts"
+    },
+    {
+      "name": "ResourceReadResult",
+      "kind": "interface",
+      "language": "TypeScript",
+      "field_count": 1,
+      "source_file": "spec.types.ts"
+    },
+    {
+      "name": "ResourcesListResult",
+      "kind": "interface",
+      "language": "TypeScript",
+      "field_count": 2,
+      "source_file": "spec.types.ts"
+    },
+    {
+      "name": "ResourceTemplate",
+      "kind": "interface",
+      "language": "TypeScript",
+      "field_count": 4,
+      "source_file": "spec.types.ts"
+    },
+    {
+      "name": "ServerInfo",
+      "kind": "interface",
+      "language": "TypeScript",
+      "field_count": 2,
+      "source_file": "spec.types.ts"
+    },
+    {
+      "name": "SessionContext",
+      "kind": "interface",
+      "language": "TypeScript",
+      "field_count": 4,
+      "source_file": "spec.types.ts"
+    },
+    {
+      "name": "StandardSchemaV1",
+      "kind": "interface",
+      "language": "TypeScript",
+      "field_count": 3,
+      "source_file": "spec.types.ts"
+    },
+    {
+      "name": "ToolCallResult",
+      "kind": "interface",
+      "language": "TypeScript",
+      "field_count": 3,
+      "source_file": "spec.types.ts"
+    },
+    {
+      "name": "ToolContentBlock",
+      "kind": "interface",
+      "language": "TypeScript",
+      "field_count": 4,
+      "source_file": "spec.types.ts"
+    },
+    {
+      "name": "ToolDefinition",
+      "kind": "interface",
+      "language": "TypeScript",
+      "field_count": 4,
+      "source_file": "spec.types.ts"
+    },
+    {
+      "name": "ToolSchema",
+      "kind": "interface",
+      "language": "TypeScript",
+      "field_count": 4,
+      "source_file": "spec.types.ts"
+    },
+    {
+      "name": "ToolsListResult",
+      "kind": "interface",
+      "language": "TypeScript",
+      "field_count": 1,
+      "source_file": "spec.types.ts"
+    }
+  ],
+  "sql_schema": [],
+  "architecture_signals": {
+    "patterns_detected": [],
+    "layer_boundaries": [],
+    "separation_score": 0.6
+  },
+  "ai_context": {
+    "project_summary": "AXIS Chlover is a library built with Markdown. It contains 94 files across 1 top-level directories. It defines 31 domain models.",
+    "key_abstractions": [
+      "mcp/ (project_directory)"
+    ],
+    "conventions": [
+      "TypeScript strict mode"
+    ],
+    "warnings": [
+      "No test files detected",
+      "No CI/CD pipeline detected",
+      "No lockfile found — dependency versions may be inconsistent"
+    ]
+  },
+  "source_file_tree": "ab-test-plan.md (2.6 KB)\nagent-purchasing-playbook.md (16.0 KB)\nAGENTS.md (9.9 KB)\narchitecture-summary.md (6.3 KB)\nartifact-spec.md (1.4 KB)\nasset-checklist.md (1.2 KB)\nasset-guidelines.md (1.7 KB)\nautomation-pipeline.yaml (2.7 KB)\nbrand-board.md (4.5 KB)\nbrand-guidelines.md (2.6 KB)\ncampaign-brief.md (2.0 KB)\ncanvas-spec.json (3.2 KB)\ncapability-registry.json (1.7 KB)\nchannel-rulebook.md (3.3 KB)\ncheckout-flow.md (10.4 KB)\ncitation-index.json (1.1 KB)\nCLAUDE.md (6.2 KB)\ncollection-map.md (1.7 KB)\ncommerce-registry.json (6.2 KB)\ncomponent-guidelines.md (1.8 KB)\ncomponent-library.json (4.8 KB)\ncomponent-theme-map.json (1.7 KB)\nconnector-map.yaml (3.0 KB)\ncontent-audit.md (1.9 KB)\ncontent-constraints.md (2.7 KB)\ncost-estimate.json (5.1 KB)\ncro-playbook.md (1.5 KB)\ndark-mode-tokens.json (3.1 KB)\ndashboard-widget.tsx (1.2 KB)\ndependency-hotspots.md (0.6 KB)\nembed-snippet.ts (1.2 KB)\nexport-manifest.yaml (2.2 KB)\nfunnel-map.md (2.4 KB)\ngenerated-component.tsx (1.3 KB)\ngenerative-sketch.ts (4.1 KB)\ngraph-prompt-map.json (9.7 KB)\nincident-template.md (2.8 KB)\nlayout-patterns.md (1.6 KB)\nlinking-policy.md (2.3 KB)\nmcp-config.json (9.7 KB)\nmcp-registry-metadata.json (0.6 KB)\nmcp/build-artifacts.md (1.0 KB)\nmcp/core-implementation-artifacts.md (16.5 KB)\nmcp/fintech-domain-schema.yaml (2.9 KB)\nmcp/fintech-mcp-surface-package.md (4.6 KB)\nmcp/monorepo-structure.md (3.2 KB)\nmcp/package-json.package.template.json (0.6 KB)\nmcp/package-json.root.template.json (0.7 KB)\nmcp/project-setup.md (0.9 KB)\nmcp/README.md (1.9 KB)\nmcp/testing-documentation-polish-artifacts.md (2.0 KB)\nmcp/tsconfig.package.template.json (0.7 KB)\nmcp/tsconfig.root.template.json (1.1 KB)\nmessaging-system.yaml (1.4 KB)\nmeta-tag-audit.json (1.8 KB)\nnegotiation-rules.md (6.9 KB)\nnotebook-summary.md (2.2 KB)\nobsidian-skill-pack.md (2.9 KB)\nparameter-pack.json (2.2 KB)\npolicy-pack.md (2.4 KB)\nposter-layouts.md (2.7 KB)\nproduct-schema.json (7.6 KB)\nPROJECT_BACKGROUND_AND_RESTART.md (7.1 KB)\nprompt-diff-report.md (1.2 KB)\nprotocol-spec.md (9.0 KB)\nrefactor-checklist.md (2.7 KB)\nremotion-script.ts (3.2 KB)\nrender-config.json (3.9 KB)\nrepo-run-stats.json (1.9 KB)\nresearch-threads.md (1.9 KB)\nroot-cause-checklist.md (4.2 KB)\nroute-priority-map.md (0.3 KB)\nscene-plan.md (2.3 KB)\nschema-recommendations.json (0.5 KB)\nsequence-pack.md (1.9 KB)\nserver-manifest.yaml (9.9 KB)\nsocial-pack.md (1.6 KB)\nsource-map.json (3.5 KB)\nspec.types.ts (5.3 KB)\nstoryboard.md (4.2 KB)\nstudy-brief.md (2.9 KB)\nsuperpower-pack.md (1.5 KB)\ntemplate-pack.md (2.2 KB)\ntest-generation-rules.md (3.8 KB)\ntheme-guidelines.md (9.3 KB)\ntheme.css (9.9 KB)\ntoken-budget-plan.md (2.2 KB)\ntracing-rules.md (2.3 KB)\nui-audit.md (2.2 KB)\nvariation-matrix.json (5.5 KB)\nvault-rules.md (2.3 KB)\nvoice-and-tone.md (2.8 KB)\nworkflow-pack.md (2.2 KB)\nworkflow-registry.json (2.5 KB)"
+}

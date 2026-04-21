@@ -1,0 +1,37 @@
+name: weekly-hygiene-full
+description: "Comprehensive weekly pruning for clean v3 delivery and ongoing repo health."
+target: "production-handover"
+cadence: "weekly"
+phases:
+  - name: full_artifact_cleanup
+    remove:
+      - all_archive_content_except: ["REPO_SNAPSHOT.yaml"]
+      - old_audits: ["archive/audits/*"]
+      - temporary_docs: ["demo_script.md", "axis_analyze_cli_output.txt"]
+      - duplicate_configs: ["package-lock.json if zero-sized or outdated"]
+
+  - name: deep_dead_code_removal
+    tools:
+      - frontend: "knip --production"
+    remove_unused_dependencies: true
+    remove_unreachable_routes: true
+
+  - name: context_refresh
+    regenerate:
+      - context-map.json (slim version)
+      - workflow-registry.json (only active workflows)
+      - forge-manifest.json (clean pricing and quality grade)
+
+  - name: quality_gates
+    enforce:
+      - no_scattered_MEMORY_files
+      - test_coverage_above: 70
+      - bundle_size_check
+    documentation: "Update voice-and-tone.md and wedge_portfolio if needed"
+    verify_commands:
+      - "echo \"No standard build/test command detected - customize verify.commands\""
+
+  - name: handover_prep
+    output:
+      - "README.md with clear clean-v3 handover statement"
+      - "remove_all_dev_comments_and_todos_unless_production"

@@ -1,0 +1,30 @@
+{
+  "name": "axis-chlover",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "packageManager": "npm@10.0.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w packages/server && npm run build -w apps/api",
+    "dev": "npm run dev -w apps/api",
+    "test": "npx vitest run --passWithNoTests",
+    "typecheck": "npm run typecheck -w packages/server && npm run typecheck -w apps/api",
+    "release:gate:v1": "node scripts/release-gate-v1.mjs",
+    "release:gate:v2": "node scripts/release-gate-v2.mjs",
+    "release:gate:v3": "node scripts/release-gate-v3.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "vitest": "^2.1.8"
+  }
+}

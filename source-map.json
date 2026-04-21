@@ -1,0 +1,39 @@
+{
+  "project": "AXIS Chlover",
+  "generated_at": "2026-04-21T04:03:18.596Z",
+  "structure": {
+    "total_files": 94,
+    "total_directories": 1,
+    "total_loc": 8494
+  },
+  "languages": {
+    "Markdown": {
+      "files": 57,
+      "percentage": 45.6
+    },
+    "JSON": {
+      "files": 24,
+      "percentage": 38.1
+    },
+    "YAML": {
+      "files": 6,
+      "percentage": 8
+    },
+    "TypeScript": {
+      "files": 6,
+      "percentage": 5
+    },
+    "CSS": {
+      "files": 1,
+      "percentage": 3.2
+    }
+  },
+  "layers": {},
+  "entry_points": [],
+  "routes": [],
+  "hotspots": [],
+  "internal_import_count": 0,
+  "external_dependency_count": 0,
+  "source_file_count": 94,
+  "file_tree": "ab-test-plan.md (2.6 KB)\nagent-purchasing-playbook.md (16.0 KB)\nAGENTS.md (9.9 KB)\narchitecture-summary.md (6.3 KB)\nartifact-spec.md (1.4 KB)\nasset-checklist.md (1.2 KB)\nasset-guidelines.md (1.7 KB)\nautomation-pipeline.yaml (2.7 KB)\nbrand-board.md (4.5 KB)\nbrand-guidelines.md (2.6 KB)\ncampaign-brief.md (2.0 KB)\ncanvas-spec.json (3.2 KB)\ncapability-registry.json (1.7 KB)\nchannel-rulebook.md (3.3 KB)\ncheckout-flow.md (10.4 KB)\ncitation-index.json (1.1 KB)\nCLAUDE.md (6.2 KB)\ncollection-map.md (1.7 KB)\ncommerce-registry.json (6.2 KB)\ncomponent-guidelines.md (1.8 KB)\ncomponent-library.json (4.8 KB)\ncomponent-theme-map.json (1.7 KB)\nconnector-map.yaml (3.0 KB)\ncontent-audit.md (1.9 KB)\ncontent-constraints.md (2.7 KB)\ncost-estimate.json (5.1 KB)\ncro-playbook.md (1.5 KB)\ndark-mode-tokens.json (3.1 KB)\ndashboard-widget.tsx (1.2 KB)\ndependency-hotspots.md (0.6 KB)\nembed-snippet.ts (1.2 KB)\nexport-manifest.yaml (2.2 KB)\nfunnel-map.md (2.4 KB)\ngenerated-component.tsx (1.3 KB)\ngenerative-sketch.ts (4.1 KB)\ngraph-prompt-map.json (9.7 KB)\nincident-template.md (2.8 KB)\nlayout-patterns.md (1.6 KB)\nlinking-policy.md (2.3 KB)\nmcp-config.json (9.7 KB)\nmcp-registry-metadata.json (0.6 KB)\nmcp/build-artifacts.md (1.0 KB)\nmcp/core-implementation-artifacts.md (16.5 KB)\nmcp/fintech-domain-schema.yaml (2.9 KB)\nmcp/fintech-mcp-surface-package.md (4.6 KB)\nmcp/monorepo-structure.md (3.2 KB)\nmcp/package-json.package.template.json (0.6 KB)\nmcp/package-json.root.template.json (0.7 KB)\nmcp/project-setup.md (0.9 KB)\nmcp/README.md (1.9 KB)\nmcp/testing-documentation-polish-artifacts.md (2.0 KB)\nmcp/tsconfig.package.template.json (0.7 KB)\nmcp/tsconfig.root.template.json (1.1 KB)\nmessaging-system.yaml (1.4 KB)\nmeta-tag-audit.json (1.8 KB)\nnegotiation-rules.md (6.9 KB)\nnotebook-summary.md (2.2 KB)\nobsidian-skill-pack.md (2.9 KB)\nparameter-pack.json (2.2 KB)\npolicy-pack.md (2.4 KB)\nposter-layouts.md (2.7 KB)\nproduct-schema.json (7.6 KB)\nPROJECT_BACKGROUND_AND_RESTART.md (7.1 KB)\nprompt-diff-report.md (1.2 KB)\nprotocol-spec.md (9.0 KB)\nrefactor-checklist.md (2.7 KB)\nremotion-script.ts (3.2 KB)\nrender-config.json (3.9 KB)\nrepo-run-stats.json (1.9 KB)\nresearch-threads.md (1.9 KB)\nroot-cause-checklist.md (4.2 KB)\nroute-priority-map.md (0.3 KB)\nscene-plan.md (2.3 KB)\nschema-recommendations.json (0.5 KB)\nsequence-pack.md (1.9 KB)\nserver-manifest.yaml (9.9 KB)\nsocial-pack.md (1.6 KB)\nsource-map.json (3.5 KB)\nspec.types.ts (5.3 KB)\nstoryboard.md (4.2 KB)\nstudy-brief.md (2.9 KB)\nsuperpower-pack.md (1.5 KB)\ntemplate-pack.md (2.2 KB)\ntest-generation-rules.md (3.8 KB)\ntheme-guidelines.md (9.3 KB)\ntheme.css (9.9 KB)\ntoken-budget-plan.md (2.2 KB)\ntracing-rules.md (2.3 KB)\nui-audit.md (2.2 KB)\nvariation-matrix.json (5.5 KB)\nvault-rules.md (2.3 KB)\nvoice-and-tone.md (2.8 KB)\nworkflow-pack.md (2.2 KB)\nworkflow-registry.json (2.5 KB)"
+}

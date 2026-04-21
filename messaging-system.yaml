@@ -1,0 +1,44 @@
+# Messaging System
+# Project: AXIS Chlover
+# Generated: 2026-04-21T04:03:18.586Z
+# Summary: AXIS Chlover is a library built with Markdown. It contains 94 files across 1 top-level directories. It defines 31 domain models.
+
+product:
+  name: "AXIS Chlover"
+  type: "library"
+  primary_language: "Markdown"
+
+taglines:
+  primary: "AXIS Chlover is a library built with Markdown. It contains 94 files across 1 top-level directories. It defines 31 domain models."
+  technical: "Markdown library — 94 files, 8,494 lines"
+  conceptual: "Built around mcp/ (project_directory)"
+
+value_propositions:
+  - id: domain_model
+    headline: "31 Domain Entities"
+    detail: "Rich domain model with AXISChloverConfig, AXISChloverConfig, Edge, Node, CancelParams and 26 more."
+  - id: architecture
+    headline: "Clean Architecture (0.60 separation)"
+    detail: "Well-structured with 0 layer boundaries."
+
+feature_messages:
+  language_support:
+    count: 5
+    message: "5 languages detected and analyzed"
+    breakdown:
+      - "Markdown: 3,875 lines (45.6%)"
+      - "JSON: 3,240 lines (38.1%)"
+      - "YAML: 682 lines (8%)"
+      - "TypeScript: 427 lines (5%)"
+      - "CSS: 270 lines (3.2%)"
+
+calls_to_action:
+  primary:
+    label: "Upload Project"
+    context: "Main landing page, empty states"
+  secondary:
+    label: "View Results"
+    context: "After snapshot processing complete"
+  api:
+    label: "Send Snapshot via API"
+    context: "Developer documentation, API reference"

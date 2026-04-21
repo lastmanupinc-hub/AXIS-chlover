@@ -1,0 +1,21 @@
+{
+  "project": "AXIS Chlover",
+  "generated_at": "2026-04-21T04:03:18.572Z",
+  "project_summary": "AXIS Chlover is a library built with Markdown. It contains 94 files across 1 top-level directories. It defines 31 domain models.",
+  "detected_stack": [],
+  "total_recommendations": 1,
+  "recommendations": [
+    {
+      "page": "/",
+      "schema_type": "WebSite",
+      "priority": "high",
+      "fields": [
+        "name",
+        "url",
+        "description",
+        "potentialAction (SearchAction)"
+      ]
+    }
+  ],
+  "source_page_files": null
+}

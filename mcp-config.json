@@ -1,0 +1,351 @@
+{
+  "mcpVersion": "1.0",
+  "project": "AXIS Chlover",
+  "generated_at": "2026-04-21T04:03:18.601Z",
+  "project_summary": "AXIS Chlover is a library built with Markdown. It contains 94 files across 1 top-level directories. It defines 31 domain models.",
+  "detected_stack": [],
+  "server": {
+    "name": "axis-chlover-mcp",
+    "version": "0.1.0",
+    "description": "MCP server configuration for AXIS Chlover"
+  },
+  "capabilities": {
+    "tools": true,
+    "resources": true,
+    "prompts": true
+  },
+  "tools": [
+    {
+      "name": "read_file",
+      "description": "Read source files from the project",
+      "category": "filesystem",
+      "enabled": true
+    },
+    {
+      "name": "list_directory",
+      "description": "List directory contents",
+      "category": "filesystem",
+      "enabled": true
+    },
+    {
+      "name": "search_files",
+      "description": "Search for files by pattern",
+      "category": "filesystem",
+      "enabled": true
+    },
+    {
+      "name": "run_build",
+      "description": "Execute npm build",
+      "category": "build",
+      "enabled": true
+    },
+    {
+      "name": "run_tests",
+      "description": "Execute test suite via npm test",
+      "category": "build",
+      "enabled": true
+    },
+    {
+      "name": "type_check",
+      "description": "Run TypeScript type checking (tsc --noEmit)",
+      "category": "build",
+      "enabled": false
+    },
+    {
+      "name": "git_status",
+      "description": "Check repository status",
+      "category": "git",
+      "enabled": true
+    },
+    {
+      "name": "git_diff",
+      "description": "Show changes in working directory",
+      "category": "git",
+      "enabled": true
+    },
+    {
+      "name": "git_log",
+      "description": "Show recent commit history",
+      "category": "git",
+      "enabled": true
+    }
+  ],
+  "resources": [
+    {
+      "uri": "project://AXIS Chlover/context-map",
+      "name": "Context Map",
+      "description": "Full project context map with structure, detection, and AI context",
+      "mimeType": "application/json"
+    },
+    {
+      "uri": "project://AXIS Chlover/repo-profile",
+      "name": "Repository Profile",
+      "description": "Repository health profile with detection and goals",
+      "mimeType": "application/yaml"
+    },
+    {
+      "uri": "model://AXIS Chlover/AXISChloverConfig",
+      "name": "AXISChloverConfig",
+      "description": "interface with 2 fields (generated-component.tsx)",
+      "mimeType": "application/json"
+    },
+    {
+      "uri": "model://AXIS Chlover/AXISChloverConfig",
+      "name": "AXISChloverConfig",
+      "description": "interface with 0 fields (generated-component.tsx)",
+      "mimeType": "application/json"
+    },
+    {
+      "uri": "model://AXIS Chlover/Edge",
+      "name": "Edge",
+      "description": "interface with 3 fields (generative-sketch.ts)",
+      "mimeType": "application/json"
+    },
+    {
+      "uri": "model://AXIS Chlover/Node",
+      "name": "Node",
+      "description": "interface with 7 fields (generative-sketch.ts)",
+      "mimeType": "application/json"
+    },
+    {
+      "uri": "model://AXIS Chlover/CancelParams",
+      "name": "CancelParams",
+      "description": "interface with 1 field (spec.types.ts)",
+      "mimeType": "application/json"
+    },
+    {
+      "uri": "model://AXIS Chlover/CapabilityAdvertisement",
+      "name": "CapabilityAdvertisement",
+      "description": "interface with 5 fields (spec.types.ts)",
+      "mimeType": "application/json"
+    },
+    {
+      "uri": "model://AXIS Chlover/ClientInfo",
+      "name": "ClientInfo",
+      "description": "interface with 2 fields (spec.types.ts)",
+      "mimeType": "application/json"
+    },
+    {
+      "uri": "model://AXIS Chlover/InitializeParams",
+      "name": "InitializeParams",
+      "description": "interface with 3 fields (spec.types.ts)",
+      "mimeType": "application/json"
+    },
+    {
+      "uri": "model://AXIS Chlover/InitializeResult",
+      "name": "InitializeResult",
+      "description": "interface with 3 fields (spec.types.ts)",
+      "mimeType": "application/json"
+    },
+    {
+      "uri": "model://AXIS Chlover/JsonRpcErrorObject",
+      "name": "JsonRpcErrorObject",
+      "description": "interface with 3 fields (spec.types.ts)",
+      "mimeType": "application/json"
+    },
+    {
+      "uri": "model://AXIS Chlover/JsonRpcErrorResponse",
+      "name": "JsonRpcErrorResponse",
+      "description": "interface with 3 fields (spec.types.ts)",
+      "mimeType": "application/json"
+    },
+    {
+      "uri": "model://AXIS Chlover/ProgressParams",
+      "name": "ProgressParams",
+      "description": "interface with 3 fields (spec.types.ts)",
+      "mimeType": "application/json"
+    },
+    {
+      "uri": "model://AXIS Chlover/PromptArgument",
+      "name": "PromptArgument",
+      "description": "interface with 3 fields (spec.types.ts)",
+      "mimeType": "application/json"
+    },
+    {
+      "uri": "model://AXIS Chlover/PromptDefinition",
+      "name": "PromptDefinition",
+      "description": "interface with 3 fields (spec.types.ts)",
+      "mimeType": "application/json"
+    },
+    {
+      "uri": "model://AXIS Chlover/PromptGetParams",
+      "name": "PromptGetParams",
+      "description": "interface with 2 fields (spec.types.ts)",
+      "mimeType": "application/json"
+    }
+  ],
+  "prompts": [
+    {
+      "name": "project-context",
+      "description": "Inject AXIS Chlover project context into the conversation",
+      "arguments": []
+    },
+    {
+      "name": "code-review",
+      "description": "Review code changes against project conventions",
+      "arguments": [
+        {
+          "name": "file_path",
+          "description": "Path to the file to review",
+          "required": true
+        }
+      ]
+    }
+  ],
+  "security": {
+    "allowed_directories": [
+      "."
+    ],
+    "denied_patterns": [
+      "node_modules/**",
+      ".env*",
+      "*.key",
+      "*.pem"
+    ],
+    "max_file_size_bytes": 1048576
+  },
+  "domain_models": [
+    {
+      "name": "AXISChloverConfig",
+      "kind": "interface",
+      "field_count": 2,
+      "source_file": "generated-component.tsx",
+      "resource_uri": "model://AXIS Chlover/AXISChloverConfig"
+    },
+    {
+      "name": "AXISChloverConfig",
+      "kind": "interface",
+      "field_count": 0,
+      "source_file": "generated-component.tsx",
+      "resource_uri": "model://AXIS Chlover/AXISChloverConfig"
+    },
+    {
+      "name": "Edge",
+      "kind": "interface",
+      "field_count": 3,
+      "source_file": "generative-sketch.ts",
+      "resource_uri": "model://AXIS Chlover/Edge"
+    },
+    {
+      "name": "Node",
+      "kind": "interface",
+      "field_count": 7,
+      "source_file": "generative-sketch.ts",
+      "resource_uri": "model://AXIS Chlover/Node"
+    },
+    {
+      "name": "CancelParams",
+      "kind": "interface",
+      "field_count": 1,
+      "source_file": "spec.types.ts",
+      "resource_uri": "model://AXIS Chlover/CancelParams"
+    },
+    {
+      "name": "CapabilityAdvertisement",
+      "kind": "interface",
+      "field_count": 5,
+      "source_file": "spec.types.ts",
+      "resource_uri": "model://AXIS Chlover/CapabilityAdvertisement"
+    },
+    {
+      "name": "ClientInfo",
+      "kind": "interface",
+      "field_count": 2,
+      "source_file": "spec.types.ts",
+      "resource_uri": "model://AXIS Chlover/ClientInfo"
+    },
+    {
+      "name": "InitializeParams",
+      "kind": "interface",
+      "field_count": 3,
+      "source_file": "spec.types.ts",
+      "resource_uri": "model://AXIS Chlover/InitializeParams"
+    },
+    {
+      "name": "InitializeResult",
+      "kind": "interface",
+      "field_count": 3,
+      "source_file": "spec.types.ts",
+      "resource_uri": "model://AXIS Chlover/InitializeResult"
+    },
+    {
+      "name": "JsonRpcErrorObject",
+      "kind": "interface",
+      "field_count": 3,
+      "source_file": "spec.types.ts",
+      "resource_uri": "model://AXIS Chlover/JsonRpcErrorObject"
+    },
+    {
+      "name": "JsonRpcErrorResponse",
+      "kind": "interface",
+      "field_count": 3,
+      "source_file": "spec.types.ts",
+      "resource_uri": "model://AXIS Chlover/JsonRpcErrorResponse"
+    },
+    {
+      "name": "ProgressParams",
+      "kind": "interface",
+      "field_count": 3,
+      "source_file": "spec.types.ts",
+      "resource_uri": "model://AXIS Chlover/ProgressParams"
+    },
+    {
+      "name": "PromptArgument",
+      "kind": "interface",
+      "field_count": 3,
+      "source_file": "spec.types.ts",
+      "resource_uri": "model://AXIS Chlover/PromptArgument"
+    },
+    {
+      "name": "PromptDefinition",
+      "kind": "interface",
+      "field_count": 3,
+      "source_file": "spec.types.ts",
+      "resource_uri": "model://AXIS Chlover/PromptDefinition"
+    },
+    {
+      "name": "PromptGetParams",
+      "kind": "interface",
+      "field_count": 2,
+      "source_file": "spec.types.ts",
+      "resource_uri": "model://AXIS Chlover/PromptGetParams"
+    },
+    {
+      "name": "PromptGetResult",
+      "kind": "interface",
+      "field_count": 1,
+      "source_file": "spec.types.ts",
+      "resource_uri": "model://AXIS Chlover/PromptGetResult"
+    },
+    {
+      "name": "PromptMessage",
+      "kind": "interface",
+      "field_count": 2,
+      "source_file": "spec.types.ts",
+      "resource_uri": "model://AXIS Chlover/PromptMessage"
+    },
+    {
+      "name": "ResourceContent",
+      "kind": "interface",
+      "field_count": 4,
+      "source_file": "spec.types.ts",
+      "resource_uri": "model://AXIS Chlover/ResourceContent"
+    },
+    {
+      "name": "ResourceDefinition",
+      "kind": "interface",
+      "field_count": 4,
+      "source_file": "spec.types.ts",
+      "resource_uri": "model://AXIS Chlover/ResourceDefinition"
+    },
+    {
+      "name": "ResourceReadParams",
+      "kind": "interface",
+      "field_count": 1,
+      "source_file": "spec.types.ts",
+      "resource_uri": "model://AXIS Chlover/ResourceReadParams"
+    }
+  ],
+  "sql_schema": null,
+  "detected_mcp_files": []
+}

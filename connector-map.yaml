@@ -1,0 +1,138 @@
+# Connector Map
+# Project: AXIS Chlover
+# Generated: 2026-04-21T04:03:18.602Z
+# Summary: AXIS Chlover is a library built with Markdown. It contains 94 files across 1 top-level directories. It defines 31 domain models.
+
+connectors:
+  - id: vscode
+    name: VS Code
+    type: ide
+    protocol: mcp
+    status: available
+    capabilities:
+      - file_editing
+      - terminal_execution
+      - diagnostics
+      - code_actions
+  - id: cursor
+    name: Cursor
+    type: ide
+    protocol: mcp
+    status: available
+    capabilities:
+      - file_editing
+      - terminal_execution
+      - ai_chat
+  - id: git
+    name: Git
+    type: version_control
+    protocol: git
+    status: available
+    capabilities:
+      - commit
+      - branch
+      - merge
+      - push
+
+resources:
+  - id: axischloverconfig
+    name: AXISChloverConfig
+    type: domain_model
+    kind: interface
+    fields: 2
+    source: generated-component.tsx
+  - id: axischloverconfig
+    name: AXISChloverConfig
+    type: domain_model
+    kind: interface
+    fields: 0
+    source: generated-component.tsx
+  - id: edge
+    name: Edge
+    type: domain_model
+    kind: interface
+    fields: 3
+    source: generative-sketch.ts
+  - id: node
+    name: Node
+    type: domain_model
+    kind: interface
+    fields: 7
+    source: generative-sketch.ts
+  - id: cancelparams
+    name: CancelParams
+    type: domain_model
+    kind: interface
+    fields: 1
+    source: spec.types.ts
+  - id: capabilityadvertisement
+    name: CapabilityAdvertisement
+    type: domain_model
+    kind: interface
+    fields: 5
+    source: spec.types.ts
+  - id: clientinfo
+    name: ClientInfo
+    type: domain_model
+    kind: interface
+    fields: 2
+    source: spec.types.ts
+  - id: initializeparams
+    name: InitializeParams
+    type: domain_model
+    kind: interface
+    fields: 3
+    source: spec.types.ts
+  - id: initializeresult
+    name: InitializeResult
+    type: domain_model
+    kind: interface
+    fields: 3
+    source: spec.types.ts
+  - id: jsonrpcerrorobject
+    name: JsonRpcErrorObject
+    type: domain_model
+    kind: interface
+    fields: 3
+    source: spec.types.ts
+  - id: jsonrpcerrorresponse
+    name: JsonRpcErrorResponse
+    type: domain_model
+    kind: interface
+    fields: 3
+    source: spec.types.ts
+  - id: progressparams
+    name: ProgressParams
+    type: domain_model
+    kind: interface
+    fields: 3
+    source: spec.types.ts
+  - id: promptargument
+    name: PromptArgument
+    type: domain_model
+    kind: interface
+    fields: 3
+    source: spec.types.ts
+  - id: promptdefinition
+    name: PromptDefinition
+    type: domain_model
+    kind: interface
+    fields: 3
+    source: spec.types.ts
+  - id: promptgetparams
+    name: PromptGetParams
+    type: domain_model
+    kind: interface
+    fields: 2
+    source: spec.types.ts
+
+integration_flows:
+  - name: development_loop
+    description: Standard development workflow
+    steps:
+      - connector: vscode
+        action: edit_files
+      - connector: vscode
+        action: run_tests
+      - connector: git
+        action: commit

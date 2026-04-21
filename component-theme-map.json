@@ -1,0 +1,49 @@
+{
+  "project": "AXIS Chlover",
+  "generated_at": "2026-04-21T04:03:18.584Z",
+  "detected_stack": [],
+  "primary_language": "Markdown",
+  "summary": {
+    "total_components": 2,
+    "by_type": {
+      "custom": 2
+    }
+  },
+  "components": [
+    {
+      "name": "dashboard-widget",
+      "path": "dashboard-widget.tsx",
+      "directory": "",
+      "component_type": "custom",
+      "token_categories": [
+        "colors",
+        "typography"
+      ]
+    },
+    {
+      "name": "generated-component",
+      "path": "generated-component.tsx",
+      "directory": "",
+      "component_type": "custom",
+      "token_categories": [
+        "colors",
+        "typography"
+      ]
+    }
+  ],
+  "token_usage_guidance": {
+    "interactive": "Use primary colors for CTAs, neutral for secondary. Apply spacing-2/3 for padding, radius-md.",
+    "form": "Use neutral borders, radius-base, consistent spacing-2 for padding. Error states use error-500.",
+    "container": "Use neutral backgrounds, shadow-base/md for elevation, radius-lg, spacing-4 padding.",
+    "layout": "Use breakpoint tokens for responsive behavior, z-index for stacking, spacing-4+ for margins.",
+    "overlay": "Use high z-index values, shadow-lg, radius-xl. Backdrop with neutral-900/50 opacity.",
+    "data-display": "Use neutral colors for grids/tables, spacing-2 cell padding, radius-base for cells.",
+    "decorative": "Use restrained color from primary palette. Keep size consistent with typography scale.",
+    "page": "Use section-level spacing (space-8+), neutral backgrounds, full breakpoint responsiveness.",
+    "custom": "Apply tokens based on the component's actual role. Default to neutral palette."
+  },
+  "source_component_files": [
+    "dashboard-widget.tsx",
+    "generated-component.tsx"
+  ]
+}

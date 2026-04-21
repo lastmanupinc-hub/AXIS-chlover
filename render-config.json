@@ -1,0 +1,193 @@
+{
+  "project": "AXIS Chlover",
+  "generated_at": "2026-04-21T04:03:18.617Z",
+  "composition": {
+    "id": "AXISChloverVideo",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "durationInFrames": 450
+  },
+  "scenes": [
+    {
+      "id": "intro",
+      "from": 0,
+      "duration": 90,
+      "label": "Introduction",
+      "data_points": 1
+    },
+    {
+      "id": "tech-stack",
+      "from": 90,
+      "duration": 90,
+      "label": "Tech Stack",
+      "data_points": 5
+    },
+    {
+      "id": "data-model",
+      "from": 180,
+      "duration": 90,
+      "label": "Data Model (31 entities)",
+      "data_points": 31
+    },
+    {
+      "id": "architecture",
+      "from": 270,
+      "duration": 90,
+      "label": "Architecture",
+      "data_points": 0
+    },
+    {
+      "id": "abstractions",
+      "from": 360,
+      "duration": 90,
+      "label": "Key Abstractions",
+      "data_points": 1
+    }
+  ],
+  "render": {
+    "codec": "h264",
+    "imageFormat": "jpeg",
+    "quality": 80,
+    "outputLocation": "out/AXISChlover.mp4",
+    "concurrency": 4,
+    "overwrite": true
+  },
+  "theme": {
+    "background": "#0f0f23",
+    "foreground": "#e2e8f0",
+    "accent": "#6366f1",
+    "muted": "#64748b",
+    "fontFamily": "Inter, system-ui, sans-serif"
+  },
+  "scene_data": {
+    "tech_stack": {
+      "frameworks": [],
+      "languages": [
+        {
+          "name": "Markdown",
+          "loc": 3875,
+          "percent": 45.6
+        },
+        {
+          "name": "JSON",
+          "loc": 3240,
+          "percent": 38.1
+        },
+        {
+          "name": "YAML",
+          "loc": 682,
+          "percent": 8
+        },
+        {
+          "name": "TypeScript",
+          "loc": 427,
+          "percent": 5
+        },
+        {
+          "name": "CSS",
+          "loc": 270,
+          "percent": 3.2
+        }
+      ],
+      "build_tools": [],
+      "test_frameworks": []
+    },
+    "api_surface": null,
+    "data_model": {
+      "total_models": 31,
+      "models": [
+        {
+          "name": "AXISChloverConfig",
+          "kind": "interface",
+          "fields": 2
+        },
+        {
+          "name": "AXISChloverConfig",
+          "kind": "interface",
+          "fields": 0
+        },
+        {
+          "name": "Edge",
+          "kind": "interface",
+          "fields": 3
+        },
+        {
+          "name": "Node",
+          "kind": "interface",
+          "fields": 7
+        },
+        {
+          "name": "CancelParams",
+          "kind": "interface",
+          "fields": 1
+        },
+        {
+          "name": "CapabilityAdvertisement",
+          "kind": "interface",
+          "fields": 5
+        },
+        {
+          "name": "ClientInfo",
+          "kind": "interface",
+          "fields": 2
+        },
+        {
+          "name": "InitializeParams",
+          "kind": "interface",
+          "fields": 3
+        },
+        {
+          "name": "InitializeResult",
+          "kind": "interface",
+          "fields": 3
+        },
+        {
+          "name": "JsonRpcErrorObject",
+          "kind": "interface",
+          "fields": 3
+        },
+        {
+          "name": "JsonRpcErrorResponse",
+          "kind": "interface",
+          "fields": 3
+        },
+        {
+          "name": "ProgressParams",
+          "kind": "interface",
+          "fields": 3
+        },
+        {
+          "name": "PromptArgument",
+          "kind": "interface",
+          "fields": 3
+        },
+        {
+          "name": "PromptDefinition",
+          "kind": "interface",
+          "fields": 3
+        },
+        {
+          "name": "PromptGetParams",
+          "kind": "interface",
+          "fields": 2
+        }
+      ]
+    },
+    "hotspots": null,
+    "architecture": {
+      "separation_score": 0.6,
+      "patterns": [],
+      "layers": []
+    },
+    "abstractions": [
+      "mcp/ (project_directory)"
+    ]
+  },
+  "detected_stack": {
+    "primary_language": "Markdown",
+    "total_files": 94,
+    "total_loc": 8494
+  },
+  "source_media_files": null
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-04-21T03:52:22.660Z",
+  "registry": {
+    "name": "axis-chlover-mcp-server",
+    "version": "0.1.0",
+    "description": "MCP server metadata for AXIS Chlover publishing and discovery.",
+    "capabilities": [
+      "tools",
+      "resources",
+      "prompts",
+      "domain_models"
+    ]
+  },
+  "mcp": {
+    "protocol_version": "2025-03-26",
+    "endpoint": "/mcp",
+    "transport": "streamable_http"
+  },
+  "project": {
+    "name": "AXIS Chlover",
+    "type": "library",
+    "primary_language": "Markdown"
+  }
+}

@@ -1,0 +1,51 @@
+name: postdevelopment-hygiene
+description: "Project-specific cleanup after Odyssey generation and before handover."
+target: "customer-ready-v3"
+project:
+  name: "AXIS Chlover"
+  type: "library"
+  language: "Markdown"
+  frameworks:
+    - "none-detected"
+phases:
+  - name: detect_dev_artifacts
+    actions:
+      - remove_directories:
+          - ".ai-output/"
+      - remove_files_matching:
+          - "*.test_output.txt"
+          - "build_errors.txt"
+          - "login_test_output.txt"
+          - "s16*_handler_audit.txt"
+      - remove_scattered_memory: true
+      - remove_odyssey_traces_not_required_for_handover:
+          - "AGENTS.md"
+          - "CLAUDE.md"
+          - ".cursorrules"
+          - "workflow-pack.md"
+          - "prompt-diff-report.md"
+          - "notebook-summary.md"
+          - "obsidian-skill-pack.md"
+          - "superpower-pack.md"
+          - ".ai/"
+      - preserve_for_dev_team:
+          - "README.md"
+          - "mcp-config.json"
+          - "policy-pack.md"
+          - "architecture-summary.md"
+      - project_specific_keep_paths:
+          - "src/"
+
+  - name: dead_code_scan
+    tools:
+      - frontend: "knip --production"
+    action: "report_only"
+
+  - name: verify
+    commands:
+      - "echo \"No standard build/test command detected - customize verify.commands\""
+    on_failure: "revert_changes"
+
+  - name: final_prune
+    action: "delete_verified_items"
+    require_signoff: "repo-owner"

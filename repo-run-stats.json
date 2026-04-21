@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-04-21T03:52:22.751Z",
+  "snapshot_id": "923e9c26-f784-41c3-b99f-162b7e3a6853",
+  "project_id": "7083b650-3169-423f-8fb8-47ab57a6f93b",
+  "project": {
+    "name": "AXIS Chlover",
+    "type": "library",
+    "primary_language": "Markdown"
+  },
+  "stats": {
+    "source_files_analyzed": 94,
+    "context_total_files": 94,
+    "context_total_directories": 1,
+    "context_total_loc": 6297,
+    "top_level_directories": [
+      "mcp"
+    ],
+    "top_extensions": [
+      {
+        "extension": ".md",
+        "count": 57
+      },
+      {
+        "extension": ".json",
+        "count": 24
+      },
+      {
+        "extension": ".yaml",
+        "count": 6
+      },
+      {
+        "extension": ".ts",
+        "count": 4
+      },
+      {
+        "extension": ".tsx",
+        "count": 2
+      },
+      {
+        "extension": ".css",
+        "count": 1
+      }
+    ],
+    "package": {
+      "name": null,
+      "version": null,
+      "script_count": 0,
+      "dependencies_count": 0,
+      "devDependencies_count": 0
+    },
+    "root_config_exists": {
+      "vitest": false,
+      "jest": false,
+      "playwright": false,
+      "cypress": false,
+      "eslint": false,
+      "prettier": false
+    }
+  },
+  "fintech_mcp_readiness": {
+    "score_100": 40,
+    "status": "foundational_work_required",
+    "trust_fabric_detected": false,
+    "signals": {
+      "route_count": 0,
+      "domain_model_count": 30,
+      "sql_table_count": 0,
+      "test_framework_count": 0,
+      "ci_platform": null,
+      "mcp_surface_files": 15,
+      "fintech_signal_count": 7,
+      "compliance_surface_count": 5
+    },
+    "target": "Agent-buildable fintech MCP that can harden partial repos into compliant API-callable software",
+    "next_steps": [
+      "Add explicit SQL schema or migration files for durable compliance-aware data contracts.",
+      "Add automated tests for API contracts, risk controls, and reconciliation workflows."
+    ]
+  }
+}
